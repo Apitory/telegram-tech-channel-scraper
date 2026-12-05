@@ -1,0 +1,15 @@
+{
+  "itemType": "post",
+  "channelUsername": "thehackernews",
+  "channelTitle": "The Hacker News",
+  "subscribers": 168000,
+  "postId": 10839,
+  "postUrl": "https://t.me/thehackernews/10839",
+  "dateISO": "2026-12-05T11:06:07+00:00",
+  "text": "🚨 Hackers are actively exploiting 10 vulnerabilities across Veeam and OpenEMR.\n\nResearchers recorded 1,000+ OpenEMR attacks against honeypots, with hackers stealing database credentials, deploying web shells, and planting SSH backdoors.\n\nRead: https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+  "textHtml": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i> Hackers are actively exploiting 10 vulnerabilities across Veeam and OpenEMR.<br/><br/>Researchers recorded 1,000+ OpenEMR attacks against honeypots, with hackers stealing database credentials, deploying web shells, and planting SSH backdoors.<br/><br/>Read: <a href=\"https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</a>",
+  "views": 793,
+  "forwards": null,
+  "mediaType": "photo",
+  "fetchedAt": "2026-12-05T11:28:36.724Z"
+}
